@@ -1,0 +1,2342 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "": {
+      "shouldTranslate": false
+    },
+    "#%lld": {
+      "shouldTranslate": false
+    },
+    "%@ (%@)": {
+      "shouldTranslate": false
+    },
+    "%@ · %@": {
+      "shouldTranslate": false
+    },
+    "%@ · %@ · %@ · %@": {
+      "shouldTranslate": false
+    },
+    "%@ · %lld files · %lld entries": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$lld 個檔案 · %3$lld 個項目"
+          }
+        }
+      }
+    },
+    "%@: %lld · %@": {
+      "shouldTranslate": false
+    },
+    "%@: %lld/%lld · %@": {
+      "shouldTranslate": false
+    },
+    "%lld ITEMS": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個項目"
+          }
+        }
+      }
+    },
+    "%lld TASKS": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 項工作"
+          }
+        }
+      }
+    },
+    "%lld active processes · Pressure: %@": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld 個執行中程序 · 壓力：%2$@"
+          }
+        }
+      }
+    },
+    "%lld items · est. %@": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld 個項目 · 預估 %2$@"
+          }
+        }
+      }
+    },
+    "%lld selected · %lld apps indexed": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已選 %1$lld 個 · 已索引 %2$lld 個 App"
+          }
+        }
+      }
+    },
+    "%lld%%": {
+      "shouldTranslate": false
+    },
+    "%lldP + %lldE · %lld CORES": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lldP + %2$lldE · %3$lld 核心"
+          }
+        }
+      }
+    },
+    "--with-data": {
+      "shouldTranslate": false
+    },
+    "1s": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 秒"
+          }
+        }
+      }
+    },
+    "2s": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 秒"
+          }
+        }
+      }
+    },
+    "5s": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 秒"
+          }
+        }
+      }
+    },
+    "AC / Desktop (No Battery)": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交流電／桌機（無電池）"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增"
+          }
+        }
+      }
+    },
+    "Administrator Access": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統管理員權限"
+          }
+        }
+      }
+    },
+    "Administrator authorization was cancelled or failed. Nothing was changed.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統管理員授權已取消或失敗，未做任何變更。"
+          }
+        }
+      }
+    },
+    "Analyze": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開始分析"
+          }
+        }
+      }
+    },
+    "Analyze Disk": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁碟分析"
+          }
+        }
+      }
+    },
+    "Ascending to Starfield...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在升空前往星空..."
+          }
+        }
+      }
+    },
+    "Asclepius": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阿斯克勒庇俄斯"
+          }
+        }
+      }
+    },
+    "Asclepius · System Health": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阿斯克勒庇俄斯 · 系統健康"
+          }
+        }
+      }
+    },
+    "Asks for your administrator password. Mole itself still runs as you, never as root.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "會要求輸入管理員密碼；Mole 本身仍以你的身分執行，絕不以 root 執行。"
+          }
+        }
+      }
+    },
+    "Athena": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "雅典娜"
+          }
+        }
+      }
+    },
+    "Authorize": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "授權"
+          }
+        }
+      }
+    },
+    "BLOCKED": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已封鎖"
+          }
+        }
+      }
+    },
+    "Battery": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "電池"
+          }
+        }
+      }
+    },
+    "Bident & Cerberus": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "雙叉戟與地獄犬"
+          }
+        }
+      }
+    },
+    "Browse...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "瀏覽..."
+          }
+        }
+      }
+    },
+    "Build artifacts are deleted permanently and do not go to the Trash.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建置產物會被永久刪除，不會移到垃圾桶。"
+          }
+        }
+      }
+    },
+    "CANCELLED": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已取消"
+          }
+        }
+      }
+    },
+    "CLEANABLE": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可清理"
+          }
+        }
+      }
+    },
+    "CPU": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "處理器"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
+        }
+      }
+    },
+    "Capture Snapshot": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "擷取快照"
+          }
+        }
+      }
+    },
+    "Capturing...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "擷取中..."
+          }
+        }
+      }
+    },
+    "Checked Paths": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已檢查路徑"
+          }
+        }
+      }
+    },
+    "Checking applications for Intel x86_64 slices...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在檢查 App 中的 Intel x86_64 架構…"
+          }
+        }
+      }
+    },
+    "Choose Folder": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇資料夾"
+          }
+        }
+      }
+    },
+    "Choose a specific directory or volume to inspect.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇特定資料夾或磁碟區進行空間檢查。"
+          }
+        }
+      }
+    },
+    "Clean Installers": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除安裝檔"
+          }
+        }
+      }
+    },
+    "Clean Preview (Dry-Run)": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清理預覽（Dry-Run）"
+          }
+        }
+      }
+    },
+    "Clean Whitelist": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清理白名單"
+          }
+        }
+      }
+    },
+    "Clean installer files": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除下載來的安裝檔"
+          }
+        }
+      }
+    },
+    "Clean selected items after dry-run review and confirmation.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "於乾跑預覽並確認後清理已選取的項目。"
+          }
+        }
+      }
+    },
+    "Click \"Run Optimize Dry-Run\" to inspect macOS caches, network stack, and maintenance status.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按下「執行調校預覽」以檢查 macOS 快取、網路堆疊與維護狀態。"
+          }
+        }
+      }
+    },
+    "Compare past disk usage snapshots and cleanups.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "比對過往的磁碟用量與清理紀錄。"
+          }
+        }
+      }
+    },
+    "Configure additional project directories under HOROLOGIUM · Scan Paths if needed.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如有需要，可在 HOROLOGIUM · 掃描路徑中加入其他專案資料夾。"
+          }
+        }
+      }
+    },
+    "Configure workspace directories scanned by purge.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定專案清理要掃描的工作目錄。"
+          }
+        }
+      }
+    },
+    "Confirm: %@": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確認：%@"
+          }
+        }
+      }
+    },
+    "Constellation action ready — full interactive panel arrives in Phase 3.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "星座操作已就緒——完整互動面板將於第 3 階段接入。"
+          }
+        }
+      }
+    },
+    "Continue in Terminal": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在終端機中繼續"
+          }
+        }
+      }
+    },
+    "Copied!": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已複製！"
+          }
+        }
+      }
+    },
+    "Copy Command": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "複製指令"
+          }
+        }
+      }
+    },
+    "Copy Summary": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "複製摘要"
+          }
+        }
+      }
+    },
+    "Could not open Terminal: %@": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟終端機：%@"
+          }
+        }
+      }
+    },
+    "Could not save execution history: %@": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法儲存執行紀錄：%@"
+          }
+        }
+      }
+    },
+    "Crown & Scythe": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "王冠與鐮刀"
+          }
+        }
+      }
+    },
+    "Default workspace paths": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預設工作區路徑"
+          }
+        }
+      }
+    },
+    "Delete confirmed stale build artifacts from workspace.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除已確認的舊建置產出物。"
+          }
+        }
+      }
+    },
+    "Descending to Ground...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在返回地表..."
+          }
+        }
+      }
+    },
+    "Deselect All": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消全選"
+          }
+        }
+      }
+    },
+    "Disk": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁碟"
+          }
+        }
+      }
+    },
+    "Enter your macOS login password so mo can include system-level items. It is passed directly to sudo and never stored or logged.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入你的 macOS 登入密碼，讓 mo 一併處理系統層級項目。密碼只會直接交給 sudo，不會被儲存或寫入紀錄。"
+          }
+        }
+      }
+    },
+    "Estimated space to free": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預計釋放空間"
+          }
+        }
+      }
+    },
+    "Execute %lld Items": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行 %lld 個項目"
+          }
+        }
+      }
+    },
+    "Execute Cleanup": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行清理"
+          }
+        }
+      }
+    },
+    "Execute Optimize": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行調校"
+          }
+        }
+      }
+    },
+    "Execute Purge": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行清除"
+          }
+        }
+      }
+    },
+    "Execution Readiness": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行準備狀態"
+          }
+        }
+      }
+    },
+    "Execution is blocked until the preview is ready.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預覽完成前無法執行。"
+          }
+        }
+      }
+    },
+    "Explore disk usage": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探索磁碟空間使用狀況"
+          }
+        }
+      }
+    },
+    "External Drives": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外接磁碟"
+          }
+        }
+      }
+    },
+    "FAILED": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失敗"
+          }
+        }
+      }
+    },
+    "Files are deleted permanently and do not go to the Trash.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檔案會被永久刪除，不會移到垃圾桶。"
+          }
+        }
+      }
+    },
+    "Files to be removed": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將移除的檔案"
+          }
+        }
+      }
+    },
+    "Filter apps by name or bundle ID...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依名稱或 Bundle ID 篩選..."
+          }
+        }
+      }
+    },
+    "Filter: Current": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "篩選：目前指令"
+          }
+        }
+      }
+    },
+    "Final confirmation dialog required before mo runs.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mo 執行前必須先通過最終確認對話框。"
+          }
+        }
+      }
+    },
+    "Final confirmation here, then mo confirms again in Terminal.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先在此做最終確認，mo 會在終端機中再確認一次。"
+          }
+        }
+      }
+    },
+    "Find downloaded .dmg, .pkg, .iso, .xip, and .zip installers.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "掃描下載資料夾中的 .dmg、.pkg、.iso、.xip 與 .zip 安裝檔。"
+          }
+        }
+      }
+    },
+    "Focus analysis on mounted external volumes.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只分析已掛載的外接磁碟區。"
+          }
+        }
+      }
+    },
+    "Forge Hammer": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鍛造鐵鎚"
+          }
+        }
+      }
+    },
+    "Free up disk space": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "釋放磁碟空間與快取"
+          }
+        }
+      }
+    },
+    "GROUND HORIZON · SELECT A GUARDIAN": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "地表地平線 · 選擇守護神祇"
+          }
+        }
+      }
+    },
+    "Hades": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "黑帝斯"
+          }
+        }
+      }
+    },
+    "Hammer & Anvil": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鍛造鐵鎚與鐵砧"
+          }
+        }
+      }
+    },
+    "Health Score": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "健康分數"
+          }
+        }
+      }
+    },
+    "Helm & Owl": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "戰盔與貓頭鷹"
+          }
+        }
+      }
+    },
+    "Helm, Spear & Aegis": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "戰盔、長矛與神盾"
+          }
+        }
+      }
+    },
+    "Hephaestus": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "赫菲斯托斯"
+          }
+        }
+      }
+    },
+    "Hercules": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "海克力斯"
+          }
+        }
+      }
+    },
+    "Hercules · Clean Dry-Run": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "海克力斯 · 清理預覽"
+          }
+        }
+      }
+    },
+    "Hermes": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "荷米斯"
+          }
+        }
+      }
+    },
+    "Hide Raw Output": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隱藏原始輸出"
+          }
+        }
+      }
+    },
+    "History": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歷史紀錄"
+          }
+        }
+      }
+    },
+    "I reviewed the list above and understand this cannot be undone.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我已檢視上方清單，並了解此操作無法復原。"
+          }
+        }
+      }
+    },
+    "I reviewed the list above and will confirm the final step in Terminal.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我已檢視上方清單，並會在終端機中確認最後一步。"
+          }
+        }
+      }
+    },
+    "IN TERMINAL": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終端機中"
+          }
+        }
+      }
+    },
+    "Include system-level items": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "包含系統層級項目"
+          }
+        }
+      }
+    },
+    "Incorrect password, try again.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密碼不正確，請再試一次。"
+          }
+        }
+      }
+    },
+    "Inspect recent cleanup records and reclaimed space.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檢視近期的清理紀錄與釋放空間。"
+          }
+        }
+      }
+    },
+    "Inspect space usage breakdown across your Mac via JSON scan.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透過 JSON 掃描分析全機磁碟空間分佈。"
+          }
+        }
+      }
+    },
+    "Install Mole CLI via Homebrew in Terminal, then click Re-check Installation.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在「終端機」中透過 Homebrew 安裝 Mole CLI，然後按下「重新偵測」。"
+          }
+        }
+      }
+    },
+    "Installed Applications": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安裝應用程式"
+          }
+        }
+      }
+    },
+    "Installed Apps": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安裝應用程式"
+          }
+        }
+      }
+    },
+    "Installer Files Preview": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安裝檔清除預覽"
+          }
+        }
+      }
+    },
+    "Installer files are removed by mo after you confirm in Terminal.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你在終端機中確認後，mo 才會移除安裝檔。"
+          }
+        }
+      }
+    },
+    "Items": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目數"
+          }
+        }
+      }
+    },
+    "Kronos": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "克羅諾斯"
+          }
+        }
+      }
+    },
+    "LIVE": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時"
+          }
+        }
+      }
+    },
+    "Last Run": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次執行"
+          }
+        }
+      }
+    },
+    "Lion Pelt & Club": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "獅皮與木棒"
+          }
+        }
+      }
+    },
+    "List installed apps recognized by Mole uninstaller.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "列出 Mole 可辨識的已安裝應用程式。"
+          }
+        }
+      }
+    },
+    "Live Output": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時輸出"
+          }
+        }
+      }
+    },
+    "Live Telemetry": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時監控"
+          }
+        }
+      }
+    },
+    "Loading history...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在載入歷史紀錄..."
+          }
+        }
+      }
+    },
+    "Loading installed applications...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在載入已安裝應用程式..."
+          }
+        }
+      }
+    },
+    "Locating Mole CLI...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在偵測 Mole CLI..."
+          }
+        }
+      }
+    },
+    "MOLE · 7 GODS · v%@": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MOLE · 七神 · v%@"
+          }
+        }
+      }
+    },
+    "Machine Overview": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全機空間總覽"
+          }
+        }
+      }
+    },
+    "Memory": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "記憶體"
+          }
+        }
+      }
+    },
+    "Mole CLI Not Found": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到 Mole CLI"
+          }
+        }
+      }
+    },
+    "Mole Horizon": {
+      "shouldTranslate": false
+    },
+    "Mole Horizon has not executed any operations yet.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mole Horizon 尚未執行任何操作。"
+          }
+        }
+      }
+    },
+    "Mole Horizon requires the local `mo` CLI to inspect and maintain your Mac. It will never install tools automatically.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mole Horizon 需要本機的 `mo` CLI 來檢查與維護你的 Mac，且絕不會自動安裝任何工具。"
+          }
+        }
+      }
+    },
+    "Mole Version": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mole 版本"
+          }
+        }
+      }
+    },
+    "Monitor system health": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "監控系統即時健康狀態"
+          }
+        }
+      }
+    },
+    "No apps with Intel code to remove.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有可移除 Intel 程式碼的 App。"
+          }
+        }
+      }
+    },
+    "No custom entries configured yet.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未設定自訂項目。"
+          }
+        }
+      }
+    },
+    "No disk metrics reported": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未回報磁碟數據"
+          }
+        }
+      }
+    },
+    "No leftover installer packages found.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未發現多餘的安裝檔。"
+          }
+        }
+      }
+    },
+    "No matching Mole history entries found.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到符合條件的歷史紀錄。"
+          }
+        }
+      }
+    },
+    "No old project artifacts to clean.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有可清除的舊專案產出物。"
+          }
+        }
+      }
+    },
+    "No scan run yet. Click \"Run Dry-Run Scan\" to preview reclaimable files safely.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未掃描。按下「執行預覽掃描」即可安全預覽可回收的檔案。"
+          }
+        }
+      }
+    },
+    "OK / SKIP": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正常／略過"
+          }
+        }
+      }
+    },
+    "Open Dry-Run Preview": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前往乾跑預覽"
+          }
+        }
+      }
+    },
+    "Open Log": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟紀錄檔"
+          }
+        }
+      }
+    },
+    "Opened in Terminal; see Mole history for the result.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在終端機中開啟；結果請見 Mole 歷史紀錄。"
+          }
+        }
+      }
+    },
+    "Operation History": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "操作歷史紀錄"
+          }
+        }
+      }
+    },
+    "Optimize Whitelist": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "調校白名單"
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密碼"
+          }
+        }
+      }
+    },
+    "Personal data": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "個人資料"
+          }
+        }
+      }
+    },
+    "Personal data starts selected in mo's review; press D there to keep any of it.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 mo 的檢視畫面中，個人資料預設為已選取；可按 D 保留其中任何項目。"
+          }
+        }
+      }
+    },
+    "Phase 3 dry-run verification only — confirmation dialog & sudo execution unlock in Phase 5.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "階段 3 僅執行乾跑預覽——二次確認視窗與提權執行將於第 5 階段解鎖。"
+          }
+        }
+      }
+    },
+    "Potential Space": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預計可釋放空間"
+          }
+        }
+      }
+    },
+    "Preview (Dry-Run)": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預覽（Dry-Run）"
+          }
+        }
+      }
+    },
+    "Preview Selected": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預覽已選 App"
+          }
+        }
+      }
+    },
+    "Preview an app under SCORPIUS first to inspect app & leftover files.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先在 SCORPIUS 預覽 App，以檢查 App 本體與殘留檔案。"
+          }
+        }
+      }
+    },
+    "Preview only — nothing is deleted here. To clean, open CORONA BOREALIS · Execute Cleanup.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此處僅為預覽，不會刪除任何檔案。要實際清理，請前往 CORONA BOREALIS · 執行清理。"
+          }
+        }
+      }
+    },
+    "Process Watch": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序負載監控"
+          }
+        }
+      }
+    },
+    "Project Artifact Purge Preview": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案產出物清除預覽"
+          }
+        }
+      }
+    },
+    "Projects modified in the last 7 days and cloud-synced folders are skipped automatically.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近 7 天內修改過的專案與雲端同步資料夾會自動略過。"
+          }
+        }
+      }
+    },
+    "Protected cache patterns skipped during `mo clean`.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行 `mo clean` 時跳過的保護快取樣式。"
+          }
+        }
+      }
+    },
+    "Protected maintenance checks skipped during `mo optimize`.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行 `mo optimize` 時跳過的系統調校項目。"
+          }
+        }
+      }
+    },
+    "Purge Scan Paths": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案掃描路徑"
+          }
+        }
+      }
+    },
+    "Purge build artifacts": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除舊專案建置產出物"
+          }
+        }
+      }
+    },
+    "READY": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "就緒"
+          }
+        }
+      }
+    },
+    "Re-check Installation": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新偵測"
+          }
+        }
+      }
+    },
+    "Reduce Motion (Crossfade)": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "減少動態效果（淡入淡出）"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理"
+          }
+        }
+      }
+    },
+    "Refresh caches & services": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統調校與快取重建"
+          }
+        }
+      }
+    },
+    "Refreshes system caches and services; tasks that need administrator access are skipped unless you grant it.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "會重新整理系統快取與服務；除非你授權，否則需要管理員權限的工作會被略過。"
+          }
+        }
+      }
+    },
+    "Remove apps & leftovers": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "徹底移除應用程式與殘留檔案"
+          }
+        }
+      }
+    },
+    "Removed files go to the Trash and can be recovered until the Trash is emptied (mo clean empties it).": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除的檔案會移到垃圾桶，在清空垃圾桶前都能復原（mo clean 會清空垃圾桶）。"
+          }
+        }
+      }
+    },
+    "Return to Ground": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回地表"
+          }
+        }
+      }
+    },
+    "Review & Continue…": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檢視並繼續…"
+          }
+        }
+      }
+    },
+    "Review & Execute…": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檢視並執行…"
+          }
+        }
+      }
+    },
+    "Run CAPRICORNUS dry-run first to inspect stale build artifacts.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先執行 CAPRICORNUS 預覽，以檢查過期的建置產物。"
+          }
+        }
+      }
+    },
+    "Run CYGNUS dry-run first to inspect installer files.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先執行 CYGNUS 預覽，以檢查安裝檔。"
+          }
+        }
+      }
+    },
+    "Run Dry-Run Scan": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行預覽掃描"
+          }
+        }
+      }
+    },
+    "Run Optimize Dry-Run": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行調校預覽"
+          }
+        }
+      }
+    },
+    "Run Preview (Dry-Run) first to inspect reclaimable items.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先執行預覽（Dry-Run），以檢查可回收的項目。"
+          }
+        }
+      }
+    },
+    "Run Purge Dry-Run": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行清除預覽"
+          }
+        }
+      }
+    },
+    "Run VULPECULA dry-run first to inspect optimization tasks.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先執行 VULPECULA 預覽，以檢查調校工作。"
+          }
+        }
+      }
+    },
+    "Running with administrator access…": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在以管理員權限執行…"
+          }
+        }
+      }
+    },
+    "Running…": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行中…"
+          }
+        }
+      }
+    },
+    "SAFETY GATE": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安全閘門"
+          }
+        }
+      }
+    },
+    "SUCCEEDED": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成功"
+          }
+        }
+      }
+    },
+    "Saved": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已儲存"
+          }
+        }
+      }
+    },
+    "Scan Folder": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇資料夾"
+          }
+        }
+      }
+    },
+    "Scan Installers": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "掃描安裝檔"
+          }
+        }
+      }
+    },
+    "Scan Paths": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "掃描路徑"
+          }
+        }
+      }
+    },
+    "Scan Universal Apps": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "掃描通用架構 App"
+          }
+        }
+      }
+    },
+    "Scan reclaimable caches and leftovers without deleting anything.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安全掃描可釋放的快取與殘留檔，不進行任何刪除。"
+          }
+        }
+      }
+    },
+    "Scanning Downloads & common folders for installers...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在掃描「下載項目」與常用資料夾中的安裝檔…"
+          }
+        }
+      }
+    },
+    "Scanning disk usage with `mo analyze --json`...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在使用 `mo analyze --json` 分析磁碟空間..."
+          }
+        }
+      }
+    },
+    "Scanning project build artifacts...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在掃描舊專案建置產出物..."
+          }
+        }
+      }
+    },
+    "Scanning with `mo clean --dry-run`...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在以 `mo clean --dry-run` 掃描…"
+          }
+        }
+      }
+    },
+    "Scanning...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "掃描中..."
+          }
+        }
+      }
+    },
+    "Select All": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全選"
+          }
+        }
+      }
+    },
+    "Select a mythological figure to ascend into its constellations.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點選任一位神話人物，升空展開對應的星空星座。"
+          }
+        }
+      }
+    },
+    "Select at least one installer file in the preview.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在預覽中至少選取一個安裝檔。"
+          }
+        }
+      }
+    },
+    "Select one or more apps on the left and click \"Preview Selected\" to inspect leftover paths safely.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在左側選擇一或多個 App，再按下「預覽已選 App」即可安全檢查殘留路徑。"
+          }
+        }
+      }
+    },
+    "Selected": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已勾選"
+          }
+        }
+      }
+    },
+    "Selected from latest dry-run preview": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已從最近一次乾跑預覽選取"
+          }
+        }
+      }
+    },
+    "Send to Trash": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移至垃圾桶"
+          }
+        }
+      }
+    },
+    "Serpent Staff": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阿斯克勒庇俄斯蛇杖"
+          }
+        }
+      }
+    },
+    "Serpent Staff & Elixir": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蛇杖與治療藥水"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定"
+          }
+        }
+      }
+    },
+    "Show All": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示全部"
+          }
+        }
+      }
+    },
+    "Show Raw Output": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示原始輸出"
+          }
+        }
+      }
+    },
+    "Show in Finder": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Finder 中顯示"
+          }
+        }
+      }
+    },
+    "Single Snapshot": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "單次快照"
+          }
+        }
+      }
+    },
+    "Slim Universal Apps": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精簡通用架構 App"
+          }
+        }
+      }
+    },
+    "Status Refresh Interval": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態更新頻率"
+          }
+        }
+      }
+    },
+    "Stream real-time CPU, memory, disk, battery, and process health.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時串流監控 CPU、記憶體、磁碟、電池與高負載程序。"
+          }
+        }
+      }
+    },
+    "System Health": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統健康"
+          }
+        }
+      }
+    },
+    "System Optimization Preview": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統調校預覽"
+          }
+        }
+      }
+    },
+    "System-level caches are only cleaned when you grant administrator access.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只有在你授予管理員權限時，才會清理系統層級快取。"
+          }
+        }
+      }
+    },
+    "Terminal opens next: mo shows its own final review there. Press Enter to confirm or ESC to cancel.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接著會開啟終端機，mo 會在其中顯示自己的最終確認畫面。按 Enter 確認，或按 ESC 取消。"
+          }
+        }
+      }
+    },
+    "Terminal opens next: pick the same installers in mo's selector, then confirm there.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接著會開啟終端機，請在 mo 的選單中勾選相同的安裝檔，然後在那裡確認。"
+          }
+        }
+      }
+    },
+    "The latest preview found no build artifacts to purge.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新的預覽沒有找到可清除的建置產物。"
+          }
+        }
+      }
+    },
+    "The latest preview found no optimization tasks to apply.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新的預覽沒有找到可套用的調校工作。"
+          }
+        }
+      }
+    },
+    "The latest preview found nothing to clean.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新的預覽沒有找到可清理的項目。"
+          }
+        }
+      }
+    },
+    "The login items check may ask to let Mole Horizon control System Events.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檢查登入項目時，系統可能會詢問是否允許 Mole Horizon 控制「系統事件」。"
+          }
+        }
+      }
+    },
+    "Time Sickle": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "時間鐮刀"
+          }
+        }
+      }
+    },
+    "Top Processes": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高負載程序"
+          }
+        }
+      }
+    },
+    "Underworld Bident": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "冥界雙叉戟"
+          }
+        }
+      }
+    },
+    "Uninstall Preview (Dry-Run)": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解除安裝預覽（Dry-Run）"
+          }
+        }
+      }
+    },
+    "Up": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一層"
+          }
+        }
+      }
+    },
+    "Waiting for first telemetry frame...": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待第一筆系統監控資料..."
+          }
+        }
+      }
+    },
+    "Whitelist": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "白名單／保護清單"
+          }
+        }
+      }
+    },
+    "Winged Helm": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翼帽與飛鞋"
+          }
+        }
+      }
+    },
+    "Winged Helm & Caduceus": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翼帽與雙蛇杖"
+          }
+        }
+      }
+    },
+    "Workspace directories scanned by `mo purge`.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "供 `mo purge` 掃描的開發工作目錄。"
+          }
+        }
+      }
+    },
+    "admin": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "管理員"
+          }
+        }
+      }
+    },
+    "mo Binary": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mo 執行檔"
+          }
+        }
+      }
+    },
+    "mo clean also empties your Trash permanently.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mo clean 也會永久清空你的垃圾桶。"
+          }
+        }
+      }
+    },
+    "mo clean removes every item in the preview and cannot skip individual ones. Select all items, or add the paths you want to keep to the Whitelist and preview again.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mo clean 會移除預覽中的所有項目，無法單獨略過。請全選，或將想保留的路徑加入白名單後重新預覽。"
+          }
+        }
+      }
+    },
+    "mo exited with status %lld. See the log for details.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mo 以狀態碼 %lld 結束，詳情請見紀錄檔。"
+          }
+        }
+      }
+    },
+    "mo history": {
+      "shouldTranslate": false
+    },
+    "mo optimize applies every task in the preview and cannot skip individual ones. Select all tasks, or add the tasks you want to skip to the Optimize Whitelist and preview again.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mo optimize 會套用預覽中的所有工作，無法單獨略過。請全選，或將想略過的工作加入調校白名單後重新預覽。"
+          }
+        }
+      }
+    },
+    "mo purge removes every eligible artifact and cannot skip individual ones. Select all items, or remove scan paths you want to keep and preview again.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mo purge 會移除所有符合條件的產物，無法單獨略過。請全選，或移除想保留的掃描路徑後重新預覽。"
+          }
+        }
+      }
+    },
+    "mo uninstall removes the app together with all of its listed leftovers. Select all app files, or preview again.": {
+      "localizations": {
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mo uninstall 會連同所有列出的殘留檔一起移除 App。請選取所有 App 檔案，或重新預覽。"
+          }
+        }
+      }
+    },
+    "• %@": {
+      "shouldTranslate": false
+    }
+  },
+  "version": "1.0"
+}

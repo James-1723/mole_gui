@@ -1,0 +1,729 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6D0333396359FA4544ACC1C9 /* AppState.swift */ = {isa = PBXBuildFile; fileRef = DD2F46640ABC3079E37FA609 /* AppState.swift */; };
+		5415097AE35EF57C479172EF /* MoleHorizonApp.swift */ = {isa = PBXBuildFile; fileRef = 18820A72DC2FFE6EBD56AEC6 /* MoleHorizonApp.swift */; };
+		7028943866271D8879AAD342 /* RootView.swift */ = {isa = PBXBuildFile; fileRef = 94280E3C2AE920EC16FB1809 /* RootView.swift */; };
+		565686B85E79E3B6073CDCE7 /* SettingsView.swift */ = {isa = PBXBuildFile; fileRef = E9E48D3A4BB75C39687059EC /* SettingsView.swift */; };
+		44FEDA4B92EC0FCB88904870 /* MoleConfigStore.swift */ = {isa = PBXBuildFile; fileRef = 5688E6DFC29F96A4758B9516 /* MoleConfigStore.swift */; };
+		188B2A58D8E211603AAFD1A5 /* MoleLocator.swift */ = {isa = PBXBuildFile; fileRef = B4FF5B09E6EC6C823C33CC55 /* MoleLocator.swift */; };
+		C4E84CBE9118C1B78670A2DF /* MoleService.swift */ = {isa = PBXBuildFile; fileRef = E88B7366FEFBBE01B95C70E1 /* MoleService.swift */; };
+		17C98C2725426B23BE2B0D95 /* CleanDryRunModels.swift */ = {isa = PBXBuildFile; fileRef = 323F51E19767A717AD81F5F6 /* CleanDryRunModels.swift */; };
+		00091FEA25FA33B2EDECAE70 /* MoleAnalyzeModels.swift */ = {isa = PBXBuildFile; fileRef = 579B7205283417EFDA262481 /* MoleAnalyzeModels.swift */; };
+		77BE8419AAEF8B4ECD7405FE /* MoleCommandPreviewModels.swift */ = {isa = PBXBuildFile; fileRef = 2E134F8A12EDAC3F01772C5D /* MoleCommandPreviewModels.swift */; };
+		7787882DB489CB796D09FFBA /* MoleHistoryModels.swift */ = {isa = PBXBuildFile; fileRef = 1A19CD1BF71DF0E0A8A2B19B /* MoleHistoryModels.swift */; };
+		1E1B9A750F05F68615B37DDE /* MoleStatusSnapshot.swift */ = {isa = PBXBuildFile; fileRef = 1114B13D20604ADE5F575BC4 /* MoleStatusSnapshot.swift */; };
+		9784729487DE129A938811F3 /* MythGod.swift */ = {isa = PBXBuildFile; fileRef = 64DF179DCB3AD2B72A4D89DA /* MythGod.swift */; };
+		DF3BF3B15DED39AF9F5022C4 /* ExecuteGateCardView.swift */ = {isa = PBXBuildFile; fileRef = D3E3E96F8D10C4D3FE7FA091 /* ExecuteGateCardView.swift */; };
+		3CE4233166D6123F9E1CB702 /* FolderCardView.swift */ = {isa = PBXBuildFile; fileRef = BE82D93F26D7954B136106EE /* FolderCardView.swift */; };
+		F2B31999FDD08648AF4988D6 /* HUDHeaderView.swift */ = {isa = PBXBuildFile; fileRef = 5FFE46E875FF9D30B1B19770 /* HUDHeaderView.swift */; };
+		5793ACDCA5C54D0BC85E6415 /* HorizonActionButton.swift */ = {isa = PBXBuildFile; fileRef = 0C014595FE39D44B218BAAE9 /* HorizonActionButton.swift */; };
+		267DDBA7202E60A4F2CEFA35 /* HorizonBackdropView.swift */ = {isa = PBXBuildFile; fileRef = 78C9195B156F81F1AEA3142C /* HorizonBackdropView.swift */; };
+		5951E4B54009846006CD4AC8 /* HorizonTheme.swift */ = {isa = PBXBuildFile; fileRef = 2900524DFFB8A93D3DA21C5C /* HorizonTheme.swift */; };
+		277065578D59E05AD427032D /* TelemetryRowView.swift */ = {isa = PBXBuildFile; fileRef = EC35489CB7E6AF6F2849E713 /* TelemetryRowView.swift */; };
+		1A753C689D04E60E177AC870 /* AnalyzePanelView.swift */ = {isa = PBXBuildFile; fileRef = 9A73E38605BD4228FF1CF04D /* AnalyzePanelView.swift */; };
+		E3B62CFE96F7A5B7C46001E0 /* AnalyzeViewModel.swift */ = {isa = PBXBuildFile; fileRef = 0A04556CD0083F78D46E238E /* AnalyzeViewModel.swift */; };
+		834ABB85972B4B94C2B65A8D /* CleanDryRunVerificationView.swift */ = {isa = PBXBuildFile; fileRef = 337BD35A2314E1C8B3652DC8 /* CleanDryRunVerificationView.swift */; };
+		6EA28DAECA622435DA3FCE91 /* CleanDryRunViewModel.swift */ = {isa = PBXBuildFile; fileRef = 1AD3F34BB96ED395EB275C5B /* CleanDryRunViewModel.swift */; };
+		AD23446C85BB542ED8DAD0E8 /* ConfigListEditorView.swift */ = {isa = PBXBuildFile; fileRef = 7F310ECE71FEE1CB42182087 /* ConfigListEditorView.swift */; };
+		90449185E1C3941A62291FA6 /* HistoryView.swift */ = {isa = PBXBuildFile; fileRef = D689BDBF2EADF576210C1AAF /* HistoryView.swift */; };
+		9F93611AB83862AE8A319E7D /* HistoryViewModel.swift */ = {isa = PBXBuildFile; fileRef = C9C0AC605CA7CB69EDA426C3 /* HistoryViewModel.swift */; };
+		DDCE68EDFED8ED29482895D6 /* InstallerPanelView.swift */ = {isa = PBXBuildFile; fileRef = B5A21E255275F9B75B9475D5 /* InstallerPanelView.swift */; };
+		AE0A69E92C33FB7BCD2C1B2C /* InstallerViewModel.swift */ = {isa = PBXBuildFile; fileRef = 870D21B9060160D810785AA2 /* InstallerViewModel.swift */; };
+		52BB612FC6ACD0E6930D6A2D /* MoleMissingView.swift */ = {isa = PBXBuildFile; fileRef = 3E2753101280A60AA8FCEA42 /* MoleMissingView.swift */; };
+		BA7FC2D9E6A256E742E0D2BD /* OptimizePanelView.swift */ = {isa = PBXBuildFile; fileRef = C63AE4321F8A206DA4E53887 /* OptimizePanelView.swift */; };
+		6015A74C4946E76EFD402FB5 /* OptimizeViewModel.swift */ = {isa = PBXBuildFile; fileRef = 66B86B4B05E5FAA7E0FC389E /* OptimizeViewModel.swift */; };
+		D0253A0C8DD34A6CB35A29B1 /* PurgePanelView.swift */ = {isa = PBXBuildFile; fileRef = 86B40AC84F54C10844B6C9EA /* PurgePanelView.swift */; };
+		407650BA6F995819DB42907E /* PurgeViewModel.swift */ = {isa = PBXBuildFile; fileRef = 3399E963B507C49ADF00A870 /* PurgeViewModel.swift */; };
+		089D8160C49A12A804118866 /* StatusExtraPanels.swift */ = {isa = PBXBuildFile; fileRef = 5A33C4B7A0532E2670BADCCC /* StatusExtraPanels.swift */; };
+		65F6C3CB9F770BE66BBDE4DE /* StatusVerificationView.swift */ = {isa = PBXBuildFile; fileRef = 6FE18E88537A6121872D34EC /* StatusVerificationView.swift */; };
+		9DD4061816FEB1B66F982AEA /* StatusViewModel.swift */ = {isa = PBXBuildFile; fileRef = 02B2CE0F8D6125297DDA6ABD /* StatusViewModel.swift */; };
+		340662BEE0FB0DF819FC1360 /* UninstallPanelView.swift */ = {isa = PBXBuildFile; fileRef = FB1493EF37C5141AC05F2B97 /* UninstallPanelView.swift */; };
+		E535C135DAE76ADB8BC55744 /* UninstallViewModel.swift */ = {isa = PBXBuildFile; fileRef = 93CB0FCFB168297B4BFB6D9D /* UninstallViewModel.swift */; };
+		1BA18E0738257A29D6CF23CE /* ConstellationCanvasView.swift */ = {isa = PBXBuildFile; fileRef = 9299569A57CE0860C55C652A /* ConstellationCanvasView.swift */; };
+		06647B0C92329752155613C9 /* ConstellationCatalog.swift */ = {isa = PBXBuildFile; fileRef = 541964C11B27ADBF966B6A7D /* ConstellationCatalog.swift */; };
+		A84CBA9DDD08EBE64D5AED24 /* GodSpriteAnimator.swift */ = {isa = PBXBuildFile; fileRef = 88F2D374399FA59A1CEEE3D2 /* GodSpriteAnimator.swift */; };
+		86ED9734FF8F5DE6469BE0E4 /* HorizonCameraController.swift */ = {isa = PBXBuildFile; fileRef = D39606EBA60EB0272FAF0036 /* HorizonCameraController.swift */; };
+		ED2A3F536B68066B11B6FCC0 /* HorizonDitherTextureFactory.swift */ = {isa = PBXBuildFile; fileRef = F1B1FC9A738962F0BDDE5322 /* HorizonDitherTextureFactory.swift */; };
+		89BC3AA436641A1616837EF6 /* HorizonSpriteCanvasView.swift */ = {isa = PBXBuildFile; fileRef = 960A37ED4F3B6B59292CDF29 /* HorizonSpriteCanvasView.swift */; };
+		7473910AB742112A60C77BEF /* HorizonWorldScene.swift */ = {isa = PBXBuildFile; fileRef = 6306CC2EFC5E1D9F30033B1C /* HorizonWorldScene.swift */; };
+		A02C83F4387C324047386413 /* PlaceholderSpriteFactory.swift */ = {isa = PBXBuildFile; fileRef = A31616307F7CD9869D991747 /* PlaceholderSpriteFactory.swift */; };
+		B9204C0AD207100DDE678D4E /* CleanDryRunParserTests.swift */ = {isa = PBXBuildFile; fileRef = 1D2C397C24F282C77FE48D0C /* CleanDryRunParserTests.swift */; };
+		2FC0C9BFE83D85E0988F12BF /* HorizonSceneTests.swift */ = {isa = PBXBuildFile; fileRef = BAA75890ADF22DDAF6F9FA77 /* HorizonSceneTests.swift */; };
+		04CD2A08878EEB6E74276FE0 /* MoleLocatorTests.swift */ = {isa = PBXBuildFile; fileRef = 218754FB977F6A2A80B7A40D /* MoleLocatorTests.swift */; };
+		6790D478D2AA1B245CF9B4D4 /* MoleStatusDecodingTests.swift */ = {isa = PBXBuildFile; fileRef = D27B4A98BD7450FDA077B688 /* MoleStatusDecodingTests.swift */; };
+		9B3A45C1E481750DBA220B46 /* Phase3ParsersAndConfigTests.swift */ = {isa = PBXBuildFile; fileRef = 7EBB8BF9574B05CAA6773FCF /* Phase3ParsersAndConfigTests.swift */; };
+		FC7E91637212325B5F5B3BE0 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = FDD4972AD1D484FA45A108AE /* Assets.xcassets */; };
+		0F6A06AB55459634191ABBEB /* Localizable.xcstrings */ = {isa = PBXBuildFile; fileRef = 4A8B42003A048A52D1B51128 /* Localizable.xcstrings */; };
+		D3C3D240DDC08FC66E659F8F /* HistoryStore.swift */ = {isa = PBXBuildFile; fileRef = 2E23A8D646469B46D1E6F4EC /* HistoryStore.swift */; };
+		652EAE8DE2FD7C837C4D6B67 /* PrivilegeRunner.swift */ = {isa = PBXBuildFile; fileRef = 86FA0593758E5FF9F6647897 /* PrivilegeRunner.swift */; };
+		5A59ABF7C3688E0A3D20A15D /* MoleExecutionRunner.swift */ = {isa = PBXBuildFile; fileRef = 44DD61B241CE31BA98AFE6B9 /* MoleExecutionRunner.swift */; };
+		A82FFAA41B4FD21F1E5677DB /* DestructiveExecutionPlan.swift */ = {isa = PBXBuildFile; fileRef = A79A44D29E9BEB6B9CC3EAD3 /* DestructiveExecutionPlan.swift */; };
+		E517598E6D0581677556988A /* ExecutionViewModel.swift */ = {isa = PBXBuildFile; fileRef = 043722728A0539AEDE663320 /* ExecutionViewModel.swift */; };
+		1F9B06C937B80983F572B1FC /* DestructiveConfirmationSheet.swift */ = {isa = PBXBuildFile; fileRef = 3B77CC312DEC711578B9F010 /* DestructiveConfirmationSheet.swift */; };
+		C0754471B79043D6620B806E /* Phase5ExecutionTests.swift */ = {isa = PBXBuildFile; fileRef = 4E594F6DB32387C9916CF190 /* Phase5ExecutionTests.swift */; };
+		0A47589AC24041ECA0CE5B13 /* FrameRateProbe.swift */ = {isa = PBXBuildFile; fileRef = BCC3694567C4879B00D440F1 /* FrameRateProbe.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0696190A820B9D72C7273035 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 16EEAF57BAFC2A41CAB7C99A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C9F45524962D088FBA96DA08;
+			remoteInfo = MoleHorizon;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D9730C12B890D116AC692E1F /* MoleHorizon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoleHorizon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC603BF7E2B08C9B4FFBF819 /* MoleHorizonTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoleHorizonTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD2F46640ABC3079E37FA609 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppState.swift"; path = "MoleHorizon/App/AppState.swift"; sourceTree = SOURCE_ROOT; };
+		18820A72DC2FFE6EBD56AEC6 /* MoleHorizonApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleHorizonApp.swift"; path = "MoleHorizon/App/MoleHorizonApp.swift"; sourceTree = SOURCE_ROOT; };
+		94280E3C2AE920EC16FB1809 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RootView.swift"; path = "MoleHorizon/App/RootView.swift"; sourceTree = SOURCE_ROOT; };
+		E9E48D3A4BB75C39687059EC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "MoleHorizon/App/SettingsView.swift"; sourceTree = SOURCE_ROOT; };
+		5688E6DFC29F96A4758B9516 /* MoleConfigStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleConfigStore.swift"; path = "MoleHorizon/Core/MoleConfigStore.swift"; sourceTree = SOURCE_ROOT; };
+		B4FF5B09E6EC6C823C33CC55 /* MoleLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleLocator.swift"; path = "MoleHorizon/Core/MoleLocator.swift"; sourceTree = SOURCE_ROOT; };
+		E88B7366FEFBBE01B95C70E1 /* MoleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleService.swift"; path = "MoleHorizon/Core/MoleService.swift"; sourceTree = SOURCE_ROOT; };
+		323F51E19767A717AD81F5F6 /* CleanDryRunModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CleanDryRunModels.swift"; path = "MoleHorizon/Core/Models/CleanDryRunModels.swift"; sourceTree = SOURCE_ROOT; };
+		579B7205283417EFDA262481 /* MoleAnalyzeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleAnalyzeModels.swift"; path = "MoleHorizon/Core/Models/MoleAnalyzeModels.swift"; sourceTree = SOURCE_ROOT; };
+		2E134F8A12EDAC3F01772C5D /* MoleCommandPreviewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleCommandPreviewModels.swift"; path = "MoleHorizon/Core/Models/MoleCommandPreviewModels.swift"; sourceTree = SOURCE_ROOT; };
+		1A19CD1BF71DF0E0A8A2B19B /* MoleHistoryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleHistoryModels.swift"; path = "MoleHorizon/Core/Models/MoleHistoryModels.swift"; sourceTree = SOURCE_ROOT; };
+		1114B13D20604ADE5F575BC4 /* MoleStatusSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleStatusSnapshot.swift"; path = "MoleHorizon/Core/Models/MoleStatusSnapshot.swift"; sourceTree = SOURCE_ROOT; };
+		64DF179DCB3AD2B72A4D89DA /* MythGod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MythGod.swift"; path = "MoleHorizon/Core/Models/MythGod.swift"; sourceTree = SOURCE_ROOT; };
+		D3E3E96F8D10C4D3FE7FA091 /* ExecuteGateCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ExecuteGateCardView.swift"; path = "MoleHorizon/DesignSystem/ExecuteGateCardView.swift"; sourceTree = SOURCE_ROOT; };
+		BE82D93F26D7954B136106EE /* FolderCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FolderCardView.swift"; path = "MoleHorizon/DesignSystem/FolderCardView.swift"; sourceTree = SOURCE_ROOT; };
+		5FFE46E875FF9D30B1B19770 /* HUDHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HUDHeaderView.swift"; path = "MoleHorizon/DesignSystem/HUDHeaderView.swift"; sourceTree = SOURCE_ROOT; };
+		0C014595FE39D44B218BAAE9 /* HorizonActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HorizonActionButton.swift"; path = "MoleHorizon/DesignSystem/HorizonActionButton.swift"; sourceTree = SOURCE_ROOT; };
+		78C9195B156F81F1AEA3142C /* HorizonBackdropView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HorizonBackdropView.swift"; path = "MoleHorizon/DesignSystem/HorizonBackdropView.swift"; sourceTree = SOURCE_ROOT; };
+		2900524DFFB8A93D3DA21C5C /* HorizonTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HorizonTheme.swift"; path = "MoleHorizon/DesignSystem/HorizonTheme.swift"; sourceTree = SOURCE_ROOT; };
+		EC35489CB7E6AF6F2849E713 /* TelemetryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TelemetryRowView.swift"; path = "MoleHorizon/DesignSystem/TelemetryRowView.swift"; sourceTree = SOURCE_ROOT; };
+		9A73E38605BD4228FF1CF04D /* AnalyzePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnalyzePanelView.swift"; path = "MoleHorizon/Features/Analyze/AnalyzePanelView.swift"; sourceTree = SOURCE_ROOT; };
+		0A04556CD0083F78D46E238E /* AnalyzeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnalyzeViewModel.swift"; path = "MoleHorizon/Features/Analyze/AnalyzeViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		337BD35A2314E1C8B3652DC8 /* CleanDryRunVerificationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CleanDryRunVerificationView.swift"; path = "MoleHorizon/Features/Clean/CleanDryRunVerificationView.swift"; sourceTree = SOURCE_ROOT; };
+		1AD3F34BB96ED395EB275C5B /* CleanDryRunViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CleanDryRunViewModel.swift"; path = "MoleHorizon/Features/Clean/CleanDryRunViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		7F310ECE71FEE1CB42182087 /* ConfigListEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ConfigListEditorView.swift"; path = "MoleHorizon/Features/Config/ConfigListEditorView.swift"; sourceTree = SOURCE_ROOT; };
+		D689BDBF2EADF576210C1AAF /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HistoryView.swift"; path = "MoleHorizon/Features/History/HistoryView.swift"; sourceTree = SOURCE_ROOT; };
+		C9C0AC605CA7CB69EDA426C3 /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HistoryViewModel.swift"; path = "MoleHorizon/Features/History/HistoryViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		B5A21E255275F9B75B9475D5 /* InstallerPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "InstallerPanelView.swift"; path = "MoleHorizon/Features/Installer/InstallerPanelView.swift"; sourceTree = SOURCE_ROOT; };
+		870D21B9060160D810785AA2 /* InstallerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "InstallerViewModel.swift"; path = "MoleHorizon/Features/Installer/InstallerViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		3E2753101280A60AA8FCEA42 /* MoleMissingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleMissingView.swift"; path = "MoleHorizon/Features/Onboarding/MoleMissingView.swift"; sourceTree = SOURCE_ROOT; };
+		C63AE4321F8A206DA4E53887 /* OptimizePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OptimizePanelView.swift"; path = "MoleHorizon/Features/Optimize/OptimizePanelView.swift"; sourceTree = SOURCE_ROOT; };
+		66B86B4B05E5FAA7E0FC389E /* OptimizeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OptimizeViewModel.swift"; path = "MoleHorizon/Features/Optimize/OptimizeViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		86B40AC84F54C10844B6C9EA /* PurgePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PurgePanelView.swift"; path = "MoleHorizon/Features/Purge/PurgePanelView.swift"; sourceTree = SOURCE_ROOT; };
+		3399E963B507C49ADF00A870 /* PurgeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PurgeViewModel.swift"; path = "MoleHorizon/Features/Purge/PurgeViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		5A33C4B7A0532E2670BADCCC /* StatusExtraPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StatusExtraPanels.swift"; path = "MoleHorizon/Features/Status/StatusExtraPanels.swift"; sourceTree = SOURCE_ROOT; };
+		6FE18E88537A6121872D34EC /* StatusVerificationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StatusVerificationView.swift"; path = "MoleHorizon/Features/Status/StatusVerificationView.swift"; sourceTree = SOURCE_ROOT; };
+		02B2CE0F8D6125297DDA6ABD /* StatusViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StatusViewModel.swift"; path = "MoleHorizon/Features/Status/StatusViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		FB1493EF37C5141AC05F2B97 /* UninstallPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UninstallPanelView.swift"; path = "MoleHorizon/Features/Uninstall/UninstallPanelView.swift"; sourceTree = SOURCE_ROOT; };
+		93CB0FCFB168297B4BFB6D9D /* UninstallViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UninstallViewModel.swift"; path = "MoleHorizon/Features/Uninstall/UninstallViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		9299569A57CE0860C55C652A /* ConstellationCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ConstellationCanvasView.swift"; path = "MoleHorizon/SceneEngine/ConstellationCanvasView.swift"; sourceTree = SOURCE_ROOT; };
+		541964C11B27ADBF966B6A7D /* ConstellationCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ConstellationCatalog.swift"; path = "MoleHorizon/SceneEngine/ConstellationCatalog.swift"; sourceTree = SOURCE_ROOT; };
+		88F2D374399FA59A1CEEE3D2 /* GodSpriteAnimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GodSpriteAnimator.swift"; path = "MoleHorizon/SceneEngine/GodSpriteAnimator.swift"; sourceTree = SOURCE_ROOT; };
+		D39606EBA60EB0272FAF0036 /* HorizonCameraController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HorizonCameraController.swift"; path = "MoleHorizon/SceneEngine/HorizonCameraController.swift"; sourceTree = SOURCE_ROOT; };
+		F1B1FC9A738962F0BDDE5322 /* HorizonDitherTextureFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HorizonDitherTextureFactory.swift"; path = "MoleHorizon/SceneEngine/HorizonDitherTextureFactory.swift"; sourceTree = SOURCE_ROOT; };
+		960A37ED4F3B6B59292CDF29 /* HorizonSpriteCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HorizonSpriteCanvasView.swift"; path = "MoleHorizon/SceneEngine/HorizonSpriteCanvasView.swift"; sourceTree = SOURCE_ROOT; };
+		6306CC2EFC5E1D9F30033B1C /* HorizonWorldScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HorizonWorldScene.swift"; path = "MoleHorizon/SceneEngine/HorizonWorldScene.swift"; sourceTree = SOURCE_ROOT; };
+		A31616307F7CD9869D991747 /* PlaceholderSpriteFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PlaceholderSpriteFactory.swift"; path = "MoleHorizon/SceneEngine/PlaceholderSpriteFactory.swift"; sourceTree = SOURCE_ROOT; };
+		1D2C397C24F282C77FE48D0C /* CleanDryRunParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CleanDryRunParserTests.swift"; path = "MoleHorizonTests/CleanDryRunParserTests.swift"; sourceTree = SOURCE_ROOT; };
+		BAA75890ADF22DDAF6F9FA77 /* HorizonSceneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HorizonSceneTests.swift"; path = "MoleHorizonTests/HorizonSceneTests.swift"; sourceTree = SOURCE_ROOT; };
+		218754FB977F6A2A80B7A40D /* MoleLocatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleLocatorTests.swift"; path = "MoleHorizonTests/MoleLocatorTests.swift"; sourceTree = SOURCE_ROOT; };
+		D27B4A98BD7450FDA077B688 /* MoleStatusDecodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleStatusDecodingTests.swift"; path = "MoleHorizonTests/MoleStatusDecodingTests.swift"; sourceTree = SOURCE_ROOT; };
+		7EBB8BF9574B05CAA6773FCF /* Phase3ParsersAndConfigTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Phase3ParsersAndConfigTests.swift"; path = "MoleHorizonTests/Phase3ParsersAndConfigTests.swift"; sourceTree = SOURCE_ROOT; };
+		FDD4972AD1D484FA45A108AE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "MoleHorizon/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		4A8B42003A048A52D1B51128 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; name = "Localizable.xcstrings"; path = "MoleHorizon/Resources/Localizable.xcstrings"; sourceTree = SOURCE_ROOT; };
+		71B44B9628E8A65A6CF3F455 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "MoleHorizon/Resources/Info.plist"; sourceTree = SOURCE_ROOT; };
+		1E0BDCEC50A8B19DD2474E92 /* MoleHorizon.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = "MoleHorizon.entitlements"; path = "MoleHorizon/Resources/MoleHorizon.entitlements"; sourceTree = SOURCE_ROOT; };
+		2E23A8D646469B46D1E6F4EC /* HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HistoryStore.swift"; path = "MoleHorizon/Core/HistoryStore.swift"; sourceTree = SOURCE_ROOT; };
+		86FA0593758E5FF9F6647897 /* PrivilegeRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PrivilegeRunner.swift"; path = "MoleHorizon/Core/PrivilegeRunner.swift"; sourceTree = SOURCE_ROOT; };
+		44DD61B241CE31BA98AFE6B9 /* MoleExecutionRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoleExecutionRunner.swift"; path = "MoleHorizon/Core/MoleExecutionRunner.swift"; sourceTree = SOURCE_ROOT; };
+		A79A44D29E9BEB6B9CC3EAD3 /* DestructiveExecutionPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DestructiveExecutionPlan.swift"; path = "MoleHorizon/Core/Models/DestructiveExecutionPlan.swift"; sourceTree = SOURCE_ROOT; };
+		043722728A0539AEDE663320 /* ExecutionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ExecutionViewModel.swift"; path = "MoleHorizon/Features/Execution/ExecutionViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		3B77CC312DEC711578B9F010 /* DestructiveConfirmationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DestructiveConfirmationSheet.swift"; path = "MoleHorizon/Features/Execution/DestructiveConfirmationSheet.swift"; sourceTree = SOURCE_ROOT; };
+		4E594F6DB32387C9916CF190 /* Phase5ExecutionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Phase5ExecutionTests.swift"; path = "MoleHorizonTests/Phase5ExecutionTests.swift"; sourceTree = SOURCE_ROOT; };
+		BCC3694567C4879B00D440F1 /* FrameRateProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FrameRateProbe.swift"; path = "MoleHorizon/SceneEngine/FrameRateProbe.swift"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		61D85E48ABD4C58BF0072A49 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BD897F0A7DC24ECB53342F3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3C9D7F1ECE6B1C2C05B9A223 = {
+			isa = PBXGroup;
+			children = (
+				51E219827C0845EFF76B003E /* MoleHorizon */,
+				E02C13A80F64AD5B2B327F78 /* MoleHorizonTests */,
+				5ADE8A4128725EB9150C196B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5ADE8A4128725EB9150C196B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D9730C12B890D116AC692E1F /* MoleHorizon.app */,
+				AC603BF7E2B08C9B4FFBF819 /* MoleHorizonTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		51E219827C0845EFF76B003E /* MoleHorizon */ = {
+			isa = PBXGroup;
+			children = (
+				8475FC51AB7BFD64C80513C9 /* App */,
+				C17387DB59A91C29EF8BC9B4 /* Core */,
+				FE350B7F37C495D0D0FA8D23 /* DesignSystem */,
+				65CC459E0EBB23A02978B285 /* Features */,
+				64DFDB80C56C79594CB6E87C /* Resources */,
+				35A73BEBF32B70351E943395 /* SceneEngine */,
+			);
+			name = MoleHorizon;
+			sourceTree = "<group>";
+		};
+		8475FC51AB7BFD64C80513C9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DD2F46640ABC3079E37FA609,
+				18820A72DC2FFE6EBD56AEC6,
+				94280E3C2AE920EC16FB1809,
+				E9E48D3A4BB75C39687059EC,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		C17387DB59A91C29EF8BC9B4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				1D7A7E8EE78A7EE008555E35 /* Models */,
+				5688E6DFC29F96A4758B9516,
+				B4FF5B09E6EC6C823C33CC55,
+				E88B7366FEFBBE01B95C70E1,
+				44DD61B241CE31BA98AFE6B9 /* MoleExecutionRunner.swift */,
+				86FA0593758E5FF9F6647897 /* PrivilegeRunner.swift */,
+				2E23A8D646469B46D1E6F4EC /* HistoryStore.swift */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		1D7A7E8EE78A7EE008555E35 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				323F51E19767A717AD81F5F6,
+				A79A44D29E9BEB6B9CC3EAD3 /* DestructiveExecutionPlan.swift */,
+				579B7205283417EFDA262481,
+				2E134F8A12EDAC3F01772C5D,
+				1A19CD1BF71DF0E0A8A2B19B,
+				1114B13D20604ADE5F575BC4,
+				64DF179DCB3AD2B72A4D89DA,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		FE350B7F37C495D0D0FA8D23 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				D3E3E96F8D10C4D3FE7FA091,
+				BE82D93F26D7954B136106EE,
+				5FFE46E875FF9D30B1B19770,
+				0C014595FE39D44B218BAAE9,
+				78C9195B156F81F1AEA3142C,
+				2900524DFFB8A93D3DA21C5C,
+				EC35489CB7E6AF6F2849E713,
+			);
+			name = DesignSystem;
+			sourceTree = "<group>";
+		};
+		65CC459E0EBB23A02978B285 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				9053155F857EC97045492EC2 /* Analyze */,
+				8AD96CB795265C88F59BE535 /* Clean */,
+				C1329BAC4B0A96B8118709D9 /* Config */,
+				984D69C8F47C3E1CF0FC52FE /* History */,
+				D4517B563DDFBA98BF5C1D8F /* Installer */,
+				53BD32DE4BF0B023A89F7DCA /* Onboarding */,
+				B576F1A9B13C9C32C5FF80E1 /* Optimize */,
+				C4D49901B46E7F4698B9A25C /* Purge */,
+				4AB6C36B8F8D767745C6FE3A /* Status */,
+				A502F0510AF0E1D07557F9F1 /* Uninstall */,
+			);
+			name = Features;
+			sourceTree = "<group>";
+		};
+		9053155F857EC97045492EC2 /* Analyze */ = {
+			isa = PBXGroup;
+			children = (
+				9A73E38605BD4228FF1CF04D,
+				0A04556CD0083F78D46E238E,
+			);
+			name = Analyze;
+			sourceTree = "<group>";
+		};
+		8AD96CB795265C88F59BE535 /* Clean */ = {
+			isa = PBXGroup;
+			children = (
+				337BD35A2314E1C8B3652DC8,
+				1AD3F34BB96ED395EB275C5B,
+			);
+			name = Clean;
+			sourceTree = "<group>";
+		};
+		C1329BAC4B0A96B8118709D9 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				7F310ECE71FEE1CB42182087,
+			);
+			name = Config;
+			sourceTree = "<group>";
+		};
+		984D69C8F47C3E1CF0FC52FE /* History */ = {
+			isa = PBXGroup;
+			children = (
+				D689BDBF2EADF576210C1AAF,
+				3B77CC312DEC711578B9F010 /* DestructiveConfirmationSheet.swift */,
+				C9C0AC605CA7CB69EDA426C3,
+				043722728A0539AEDE663320 /* ExecutionViewModel.swift */,
+			);
+			name = History;
+			sourceTree = "<group>";
+		};
+		D4517B563DDFBA98BF5C1D8F /* Installer */ = {
+			isa = PBXGroup;
+			children = (
+				B5A21E255275F9B75B9475D5,
+				870D21B9060160D810785AA2,
+			);
+			name = Installer;
+			sourceTree = "<group>";
+		};
+		53BD32DE4BF0B023A89F7DCA /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				3E2753101280A60AA8FCEA42,
+			);
+			name = Onboarding;
+			sourceTree = "<group>";
+		};
+		B576F1A9B13C9C32C5FF80E1 /* Optimize */ = {
+			isa = PBXGroup;
+			children = (
+				C63AE4321F8A206DA4E53887,
+				66B86B4B05E5FAA7E0FC389E,
+			);
+			name = Optimize;
+			sourceTree = "<group>";
+		};
+		C4D49901B46E7F4698B9A25C /* Purge */ = {
+			isa = PBXGroup;
+			children = (
+				86B40AC84F54C10844B6C9EA,
+				3399E963B507C49ADF00A870,
+			);
+			name = Purge;
+			sourceTree = "<group>";
+		};
+		4AB6C36B8F8D767745C6FE3A /* Status */ = {
+			isa = PBXGroup;
+			children = (
+				5A33C4B7A0532E2670BADCCC,
+				6FE18E88537A6121872D34EC,
+				02B2CE0F8D6125297DDA6ABD,
+			);
+			name = Status;
+			sourceTree = "<group>";
+		};
+		A502F0510AF0E1D07557F9F1 /* Uninstall */ = {
+			isa = PBXGroup;
+			children = (
+				FB1493EF37C5141AC05F2B97,
+				93CB0FCFB168297B4BFB6D9D,
+			);
+			name = Uninstall;
+			sourceTree = "<group>";
+		};
+		64DFDB80C56C79594CB6E87C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FDD4972AD1D484FA45A108AE,
+				4A8B42003A048A52D1B51128,
+				71B44B9628E8A65A6CF3F455,
+				1E0BDCEC50A8B19DD2474E92,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		35A73BEBF32B70351E943395 /* SceneEngine */ = {
+			isa = PBXGroup;
+			children = (
+				9299569A57CE0860C55C652A,
+				541964C11B27ADBF966B6A7D,
+				88F2D374399FA59A1CEEE3D2,
+				D39606EBA60EB0272FAF0036,
+				F1B1FC9A738962F0BDDE5322,
+				960A37ED4F3B6B59292CDF29,
+				6306CC2EFC5E1D9F30033B1C,
+				BCC3694567C4879B00D440F1 /* FrameRateProbe.swift */,
+				A31616307F7CD9869D991747,
+			);
+			name = SceneEngine;
+			sourceTree = "<group>";
+		};
+		E02C13A80F64AD5B2B327F78 /* MoleHorizonTests */ = {
+			isa = PBXGroup;
+			children = (
+				1D2C397C24F282C77FE48D0C,
+				BAA75890ADF22DDAF6F9FA77,
+				218754FB977F6A2A80B7A40D,
+				D27B4A98BD7450FDA077B688,
+				7EBB8BF9574B05CAA6773FCF,
+				4E594F6DB32387C9916CF190 /* Phase5ExecutionTests.swift */,
+			);
+			name = MoleHorizonTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C9F45524962D088FBA96DA08 /* MoleHorizon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B5CB73E473562139D609B498 /* Build configuration list for PBXNativeTarget "MoleHorizon" */;
+			buildPhases = (
+				AD7F4DA0D2B5600DAD6CC1D4 /* Sources */,
+				61D85E48ABD4C58BF0072A49 /* Frameworks */,
+				1D1DCE0D308435F6082AAF5E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoleHorizon;
+			productName = MoleHorizon;
+			productReference = D9730C12B890D116AC692E1F /* MoleHorizon.app */;
+			productType = "com.apple.product-type.application";
+		};
+		385F6D1BD8E774F956FF142E /* MoleHorizonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EEB72EF62753D58B34C0A918 /* Build configuration list for PBXNativeTarget "MoleHorizonTests" */;
+			buildPhases = (
+				C2C867FEB507DB914C2126B0 /* Sources */,
+				9BD897F0A7DC24ECB53342F3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3D81FA4A300A8BB4E4693108 /* PBXTargetDependency */,
+			);
+			name = MoleHorizonTests;
+			productName = MoleHorizonTests;
+			productReference = AC603BF7E2B08C9B4FFBF819 /* MoleHorizonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		16EEAF57BAFC2A41CAB7C99A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					C9F45524962D088FBA96DA08 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					385F6D1BD8E774F956FF142E = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = C9F45524962D088FBA96DA08;
+					};
+				};
+			};
+			buildConfigurationList = 4B2380CA9135CE36448D46F6 /* Build configuration list for PBXProject "MoleHorizon" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hant",
+				Base,
+			);
+			mainGroup = 3C9D7F1ECE6B1C2C05B9A223;
+			productRefGroup = 5ADE8A4128725EB9150C196B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C9F45524962D088FBA96DA08 /* MoleHorizon */,
+				385F6D1BD8E774F956FF142E /* MoleHorizonTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D1DCE0D308435F6082AAF5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC7E91637212325B5F5B3BE0 /* Assets.xcassets */,
+				0F6A06AB55459634191ABBEB /* Localizable.xcstrings */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AD7F4DA0D2B5600DAD6CC1D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D0333396359FA4544ACC1C9 /* AppState.swift */,
+				5415097AE35EF57C479172EF /* MoleHorizonApp.swift */,
+				7028943866271D8879AAD342 /* RootView.swift */,
+				565686B85E79E3B6073CDCE7 /* SettingsView.swift */,
+				44FEDA4B92EC0FCB88904870 /* MoleConfigStore.swift */,
+				188B2A58D8E211603AAFD1A5 /* MoleLocator.swift */,
+				C4E84CBE9118C1B78670A2DF /* MoleService.swift */,
+				5A59ABF7C3688E0A3D20A15D /* MoleExecutionRunner.swift */,
+				652EAE8DE2FD7C837C4D6B67 /* PrivilegeRunner.swift */,
+				D3C3D240DDC08FC66E659F8F /* HistoryStore.swift */,
+				17C98C2725426B23BE2B0D95 /* CleanDryRunModels.swift */,
+				A82FFAA41B4FD21F1E5677DB /* DestructiveExecutionPlan.swift */,
+				00091FEA25FA33B2EDECAE70 /* MoleAnalyzeModels.swift */,
+				77BE8419AAEF8B4ECD7405FE /* MoleCommandPreviewModels.swift */,
+				7787882DB489CB796D09FFBA /* MoleHistoryModels.swift */,
+				1E1B9A750F05F68615B37DDE /* MoleStatusSnapshot.swift */,
+				9784729487DE129A938811F3 /* MythGod.swift */,
+				DF3BF3B15DED39AF9F5022C4 /* ExecuteGateCardView.swift */,
+				3CE4233166D6123F9E1CB702 /* FolderCardView.swift */,
+				F2B31999FDD08648AF4988D6 /* HUDHeaderView.swift */,
+				5793ACDCA5C54D0BC85E6415 /* HorizonActionButton.swift */,
+				267DDBA7202E60A4F2CEFA35 /* HorizonBackdropView.swift */,
+				5951E4B54009846006CD4AC8 /* HorizonTheme.swift */,
+				277065578D59E05AD427032D /* TelemetryRowView.swift */,
+				1A753C689D04E60E177AC870 /* AnalyzePanelView.swift */,
+				E3B62CFE96F7A5B7C46001E0 /* AnalyzeViewModel.swift */,
+				834ABB85972B4B94C2B65A8D /* CleanDryRunVerificationView.swift */,
+				6EA28DAECA622435DA3FCE91 /* CleanDryRunViewModel.swift */,
+				AD23446C85BB542ED8DAD0E8 /* ConfigListEditorView.swift */,
+				90449185E1C3941A62291FA6 /* HistoryView.swift */,
+				1F9B06C937B80983F572B1FC /* DestructiveConfirmationSheet.swift */,
+				9F93611AB83862AE8A319E7D /* HistoryViewModel.swift */,
+				E517598E6D0581677556988A /* ExecutionViewModel.swift */,
+				DDCE68EDFED8ED29482895D6 /* InstallerPanelView.swift */,
+				AE0A69E92C33FB7BCD2C1B2C /* InstallerViewModel.swift */,
+				52BB612FC6ACD0E6930D6A2D /* MoleMissingView.swift */,
+				BA7FC2D9E6A256E742E0D2BD /* OptimizePanelView.swift */,
+				6015A74C4946E76EFD402FB5 /* OptimizeViewModel.swift */,
+				D0253A0C8DD34A6CB35A29B1 /* PurgePanelView.swift */,
+				407650BA6F995819DB42907E /* PurgeViewModel.swift */,
+				089D8160C49A12A804118866 /* StatusExtraPanels.swift */,
+				65F6C3CB9F770BE66BBDE4DE /* StatusVerificationView.swift */,
+				9DD4061816FEB1B66F982AEA /* StatusViewModel.swift */,
+				340662BEE0FB0DF819FC1360 /* UninstallPanelView.swift */,
+				E535C135DAE76ADB8BC55744 /* UninstallViewModel.swift */,
+				1BA18E0738257A29D6CF23CE /* ConstellationCanvasView.swift */,
+				06647B0C92329752155613C9 /* ConstellationCatalog.swift */,
+				A84CBA9DDD08EBE64D5AED24 /* GodSpriteAnimator.swift */,
+				86ED9734FF8F5DE6469BE0E4 /* HorizonCameraController.swift */,
+				ED2A3F536B68066B11B6FCC0 /* HorizonDitherTextureFactory.swift */,
+				89BC3AA436641A1616837EF6 /* HorizonSpriteCanvasView.swift */,
+				7473910AB742112A60C77BEF /* HorizonWorldScene.swift */,
+				0A47589AC24041ECA0CE5B13 /* FrameRateProbe.swift */,
+				A02C83F4387C324047386413 /* PlaceholderSpriteFactory.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2C867FEB507DB914C2126B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9204C0AD207100DDE678D4E /* CleanDryRunParserTests.swift */,
+				2FC0C9BFE83D85E0988F12BF /* HorizonSceneTests.swift */,
+				04CD2A08878EEB6E74276FE0 /* MoleLocatorTests.swift */,
+				6790D478D2AA1B245CF9B4D4 /* MoleStatusDecodingTests.swift */,
+				9B3A45C1E481750DBA220B46 /* Phase3ParsersAndConfigTests.swift */,
+				C0754471B79043D6620B806E /* Phase5ExecutionTests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3D81FA4A300A8BB4E4693108 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C9F45524962D088FBA96DA08 /* MoleHorizon */;
+			targetProxy = 0696190A820B9D72C7273035 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DA925284BA893A0B7CD58824 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		DE0782D262A66EE774C897C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		7371A6B6FA3DC61535FF98BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MoleHorizon/Resources/MoleHorizon.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoleHorizon/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.molehorizon.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		5D7977E946686638EB4B0BD7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MoleHorizon/Resources/MoleHorizon.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoleHorizon/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.molehorizon.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		640B26C23A6E466E596B316C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.molehorizon.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoleHorizon.app/Contents/MacOS/MoleHorizon";
+			};
+			name = Debug;
+		};
+		8DA32134C823EE697DE739E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.molehorizon.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoleHorizon.app/Contents/MacOS/MoleHorizon";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4B2380CA9135CE36448D46F6 /* Build configuration list for PBXProject "MoleHorizon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA925284BA893A0B7CD58824 /* Debug */,
+				DE0782D262A66EE774C897C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B5CB73E473562139D609B498 /* Build configuration list for PBXNativeTarget "MoleHorizon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7371A6B6FA3DC61535FF98BB /* Debug */,
+				5D7977E946686638EB4B0BD7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EEB72EF62753D58B34C0A918 /* Build configuration list for PBXNativeTarget "MoleHorizonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				640B26C23A6E466E596B316C /* Debug */,
+				8DA32134C823EE697DE739E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 16EEAF57BAFC2A41CAB7C99A /* Project object */;
+}

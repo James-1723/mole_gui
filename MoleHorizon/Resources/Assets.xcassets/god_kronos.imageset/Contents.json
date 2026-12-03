@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "god_kronos.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

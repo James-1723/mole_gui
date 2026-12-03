@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "god_athena.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
